@@ -3,24 +3,13 @@
 
 class StreamStats:
     def __init__(self):
-        self._data = []
-        self._ops = 0
+        raise NotImplementedError
 
     def push(self, x):
-        self._data.append(x)
+        raise NotImplementedError
 
     def result(self):
-        n = len(self._data)
-        s = 0.0
-        ss = 0.0
-        for v in self._data:
-            self._ops += 1
-            s += v
-            ss += v * v
-        if n == 0:
-            return (0.0, 0.0)
-        mean = s / n
-        return (mean, ss / n - mean * mean)
+        raise NotImplementedError
 
     def ops(self):
-        return self._ops
+        raise NotImplementedError
