@@ -1,0 +1,3 @@
+"""convfast"""
+
+from .core import *
